@@ -6,7 +6,7 @@ At 24.08.2017 we (@paneq, @yashke, @mpraglowski and @pawelpacana) gathered toget
 - project adopted C4 development model, we're still learning it ;)
 - existing contributors have been invited to RailsEventStore organization
 
-We've collected some ideas that may become interesting topics to resarch and implement:
+We've collected some ideas that may become interesting topics to research and implement:
 - rely on active_job in rails_event_store (for both sync and async handlers)
 - dynamic serializers (JSON, XML)
 - live event console (action_cable?) and event/stream browser with filtering
